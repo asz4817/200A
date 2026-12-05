@@ -11,7 +11,7 @@ This project studies how bottlenecks and random restarts affect the equilibrium 
 
 The code in this repository supports the written report by:
 1. Building a random graph with two communities (stochastic block model) and visualizing it.
-2. Computing the transition matrix P and the restart matrix P_α = (1 − α)P + αJ, where J = (1/n)·11ᵀ.
+2. Computing the transition matrix P and the restart matrix $P_\alpha = (1-\alpha)P + \alpha J, \qquad J = \tfrac{1}{n}\mathbf{1}\mathbf{1}^\top$.
 3. Computing stationary distributions iteratively and checking them against closed-form formulas:
    - No restart: π_i = d_i / (2|E|)
    - With restart: π_α = (α/n)·1ᵀ(I − (1 − α)P)⁻¹
