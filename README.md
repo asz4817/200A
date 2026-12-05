@@ -47,7 +47,7 @@ python -m pip install -r requirements.txt
 |---|---|
 | `make_connected_graph(p_in, p_out, seed)` | Generates a connected two-community SBM graph (15 + 15 nodes) |
 | `transition_matrix(G)` | Builds the random walk transition matrix P |
-| `stationary_distribution(P)` | Finds $\pi$ by iterating $\pi = \piP$ until convergence |
+| `stationary_distribution(P)` | Finds $\pi$ by iterating $\pi = \pi P$ until convergence |
 | `closed_form_stat_dist(G)` | $\pi_i = \frac{d_i}{2|E|$ for the ordinary walk |
 | `closed_form_stat_dist_alpha(alpha, P)` | Closed-form $\pi-\alpha$ with restarts |
 | `convergence(P, pi, start_node, steps)` | Total variation distance to $\pi$ at each step |
