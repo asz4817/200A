@@ -15,7 +15,7 @@ The code in this repository supports the written report by:
 3. Computing stationary distributions iteratively and checking them against closed-form formulas:
    - No restart: $\pi_i = \frac{d_i}{2|E|}$
    - With restart: $\pi_\alpha = \frac{\alpha}{n}\mathbf{1}^T (\mathbf{I} - (1-\alpha)P)^{-1}$
-4. Measuring convergence using total variation distance $‖\mu_t − \pi‖_{\text{TV}}.
+4. Measuring convergence using total variation distance $‖\mu_t − \pi‖_{\text{TV}}$.
 
 ## Experiments
 - **Graph 1 (bottleneck strength):** fixes $p_{\text{in}} = 0.4$ and varies $p_{\text{out}} \in \{0.01, 0.02, 0.05, 0.10, 0.5\}$. Smaller p_out gives slower mixing.
